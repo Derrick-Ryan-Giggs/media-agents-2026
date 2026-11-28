@@ -1,131 +1,79 @@
-# Homework 1: GPU Media Worker (write-up skeleton)
+# Module 1, Homework 1: GPU Media Worker
 
-Submit at: https://courses.datatalks.club/production-ai-agents-generative-media/homework/module1
-Due: end of Module 1 (Sun 29 Nov 2026). Check the platform for the exact time.
+## Idea
 
-Fill every `<...>`. Items marked TODO need a real run. All answers are about my own run.
+Title-card artwork for short explainer videos about Safaricom's annual reports. Each card matches one topic, the set shares one colour palette, and the same setup can be reused in Homework 3 and the capstone. Figures in the final videos will come from deterministic charts, not from the image model.
 
-## Plan (decided choices, change if needed)
+## Results
 
-| Choice | Pick | Why |
-|---|---|---|
-| Idea | Title-card artwork for Safaricom explainer videos | Same idea reused in Homework 3 and the capstone |
-| Modality | Image | Easiest path, and the lesson 02 notebook records the times for me |
-| Model | Sana (the lesson 02 model) | Same family the capstone proposal uses |
-| How to run | DevLab (JupyterLab on an L40S) with `nb-first-generation-devlab.ipynb` | No heavy local install, the GPU stack stays on Nebius. Regular price about $1.55/h (course README, read 2026-11-16, verify on the day), so keep the session short |
-| GPU | L40S (what the lesson default uses, confirm in the console) | |
-| Assets | 10 prompts, seeds 0 to 9 | Reproducible, one startup, one load, ten generations |
+| Mobile payments | Network growth | Dividends | Capital spending | Customer growth |
+|---|---|---|---|---|
+| ![Mobile payments](homework1/asset-000.png) | ![Network growth](homework1/asset-001.png) | ![Dividends](homework1/asset-002.png) | ![Capital spending](homework1/asset-003.png) | ![Customer growth](homework1/asset-004.png) |
 
-If I use a Job or a cookbook Endpoint on a preemptible GPU instead, the price is lower. Use whichever price my run actually paid.
+| Data usage | Regional expansion | Profit and margins | Digital finance | Annual report |
+|---|---|---|---|---|
+| ![Data usage](homework1/asset-005.png) | ![Regional expansion](homework1/asset-006.png) | ![Profit and margins](homework1/asset-007.png) | ![Digital finance](homework1/asset-008.png) | ![Annual report](homework1/asset-009.png) |
 
-## The 10 prompts
+## Run
 
-Common suffix for every prompt: `flat vector illustration, soft gradients, square composition, no text, no logos, no watermark`
+| Item | Value |
+|---|---|
+| Date | 28 November 2026 |
+| Platform | Nebius Serverless AI DevLab, `eu-north1` |
+| GPU and preset | L40S (`gpu-l40s-a`), 1 GPU, 8 vCPU, 32 GiB |
+| Price | $1.57 per hour (regular) |
+| Model | `Efficient-Large-Model/Sana_1600M_1024px_diffusers` |
+| Revision | `ac0da2ff55fbe434795be0dce883042e4d49e2fc` |
+| Output | 10 images, 1024x1024 |
+| Model load time | 165.9 s |
+| Median generation time | 1.38 s |
+| Peak VRAM | 10.91 GB |
 
-| # | Seed | Theme | Prompt (before the suffix) |
+Files: [executed notebook](homework1/nb-first-generation-devlab.ipynb), [summary.json](homework1/summary.json).
+
+## Prompts
+
+Suffix added to every prompt: `flat vector illustration, soft gradients, deep teal and emerald palette with warm amber highlights, centered composition, full bleed`
+
+Each image uses its row number as the seed.
+
+| Seed | Theme | Prompt | Time (s) |
 |---|---|---|---|
-| 1 | 0 | Mobile payments | Glowing green light trails linking phone silhouettes across a stylized East African city skyline at dusk |
-| 2 | 1 | Network growth | Cell towers on rolling green hills with concentric signal rings spreading over a savanna sunrise |
-| 3 | 2 | Dividends | A baobab tree whose coins grow like fruit, warm golden light |
-| 4 | 3 | Capital spending | Cranes and fiber cables laid across a landscape, blueprint lines fading into scenery |
-| 5 | 4 | Customer growth | A crowd of abstract figures forming an upward curve, bright and optimistic |
-| 6 | 5 | Data usage | Streams of luminous data flowing from a village into the clouds |
-| 7 | 6 | Regional expansion | A stylized map-shaped landscape with glowing paths crossing a border at dawn |
-| 8 | 7 | Profit and margins | Balanced scales with a rising bar of light on one side, calm teal palette |
-| 9 | 8 | Digital finance | A hand holding a phone from which a river of light flows into a small market stall |
-| 10 | 9 | Annual report | An open book whose pages fold into a skyline of buildings |
+| 0 | Mobile payments | Two large smartphones facing each other, a thick glowing arc of coins flowing between them, city skyline at dusk behind | 1.362 |
+| 1 | Network growth | A tall cell tower on a green hill, bright circular signal rings around its top, savanna sunrise | 1.373 |
+| 2 | Dividends | A large baobab tree with golden coins hanging from its branches like fruit, warm evening light | 1.384 |
+| 3 | Capital spending | A yellow construction crane lowering a giant spool of glowing fiber cable onto green hills | 1.374 |
+| 4 | Customer growth | A cheerful crowd of people walking up a rising hillside path toward a bright sunrise | 1.372 |
+| 5 | Data usage | Village homes at night with luminous streams of light rising into soft clouds | 1.39 |
+| 6 | Regional expansion | Aerial view of a glowing road crossing a river bridge between two green regions at dawn | 1.383 |
+| 7 | Profit and margins | Three glowing amber bars increasing in height beside a small stack of coins | 1.394 |
+| 8 | Digital finance | Close view of a hand holding a smartphone, a ribbon of light flowing from it to a market fruit stall | 1.389 |
+| 9 | Annual report | An open book with city buildings rising from its pages | 1.38 |
 
-The prompts avoid brand logos and any text, because image models garble text. Figures in the final videos come from deterministic charts.
+## Cost
 
-## Measurements (TODO, from the run)
+Startup time is **estimated at 660 s** from the console times of an earlier DevLab creation the same day. It was not measured for this run.
 
-| Item | Value |
+- Fixed cost per run: F = price per second x (startup + load) = $0.3602
+- Marginal cost per asset: c = price per second x median generation time = $0.00060
+- Cost per asset at N assets: c + F / N
+- **Cost per asset at N = 1000: $0.00096**
+
+## Self-hosting breakeven
+
+Closest hosted equivalent: [fal.ai Sana](https://fal.ai/models/fal-ai/sana), listed at $0.001 per megapixel (checked 28 November 2026). The listing does not name the exact Sana variant or say how megapixels are rounded. Billing in proportion to size gives p = $0.00105 per 1024x1024 image.
+
+Breakeven: N* = F / (p - c) = **about 808 images per run**.
+
+The result is sensitive to the assumptions:
+
+| Assumption | Breakeven (images) |
 |---|---|
-| Date and time of run | TODO |
-| Region | TODO |
-| GPU and preset | TODO |
-| Price per hour paid (USD) | TODO (preemptible price for my GPU and region at run time, or the regular DevLab price; see https://nebius.com/prices) |
-| Startup time `t_start` (s) | TODO |
-| Model load time `t_ready` (s) | TODO |
-| Generation time per asset (s), 10 values | TODO |
+| p = $0.00105, startup 660 s (main case) | 808 |
+| p = $0.001 flat per image, startup 660 s | 907 |
+| p = $0.002 (rounded up to 2 MP), startup 660 s | 258 |
+| p = $0.00105, startup 240 s | 397 |
 
-Then run:
+## Limits
 
-```bash
-python3 hw1_cost.py --rate-per-hour <PRICE> --t-start <S> --t-ready <R> \
-    --gen <10 times separated by spaces> --api-price <OPTIONAL_API_PRICE_PER_ASSET>
-```
-
-It prints the median generation time (Question 6) and the projected cost per asset at N = 1000 (Question 7). Before submitting, compare its formulas with lesson 05 and adjust if the lesson defines them differently.
-
-## What the submission must include (from the Module 1 README)
-
-- A notebook or `.py` script (my choice): the executed notebook from the run, saved in this folder and linked in the post.
-- The model used, generation time, projected cost per asset and the creative idea.
-- The per-call API price for the same model, or the closest equivalent if no service offers that model.
-- A calculation of the number of assets needed to reach the self-hosting breakeven point.
-
-## Answers
-
-**Question 1. What is the creative idea behind your asset and why did you choose this topic?**
-I want to turn my Safaricom annual report Q&A system into short explainer videos, and every video needs an artwork title card that fits its topic (payments, network growth, dividends and so on). I generated ten title cards, one per topic, with no text or logos in the image, because the numbers will come from charts drawn separately. I chose it because I can reuse the same factory in Homework 3 and my capstone.
-
-**Question 2. Which model did you use?**
-TODO: exact model ID, for example `Efficient-Large-Model/Sana_1600M_1024px_diffusers` (confirm against the notebook).
-
-**Question 3. Which modality?** Image.
-
-**Question 4. How did you run it?** DevLab (change if I use a Job or an Endpoint).
-
-**Question 5. Which GPU?** TODO (L40S, H100, H200, RTX PRO 6000 or Other).
-
-**Question 6. Median generation time per asset (s):** TODO (from `hw1_cost.py`).
-
-**Question 7. Projected cost per asset at N = 1000 (USD):** TODO (from `hw1_cost.py`).
-
-## Self-host breakeven (required by the Module 1 README)
-
-Break-even compares self-hosting with paying a hosted API `p` dollars per image:
-
-`N* = F / (p - c)` assets per run, where `F` is the fixed cost per run and `c` is the cost per asset. Above `N*`, self-hosting is cheaper. If `p <= c`, the API is always cheaper.
-
-| Item | Value |
-|---|---|
-| API compared against | fal.ai Sana, https://fal.ai/models/fal-ai/sana (closest hosted equivalent to the Sana I run; re-check the price on the day I submit) |
-| API price per image `p` (USD) | about $0.0010 for a 1024x1024 image. The page lists $0.001 per megapixel (checked 2026-11-28) and 1024x1024 is about 1.05 megapixels. The per-image figure is my calculation, confirm how the page bills output size |
-| `F` | TODO |
-| `c` | TODO |
-| `N*` | TODO |
-
-Caveats to state honestly: a hosted API has no startup cost and no idle risk, my GPU price is a spot or regular price at one point in time, and engineering time is not counted.
-
-## Learning in public post (draft)
-
-```
-Completed Module 1 of Production AI Agents for Generative Media!
-
-I ran <model> on Nebius Serverless AI and generated these 10 title-card images (attached).
-It takes <Z> s to generate one asset (median of 10).
-At 1000 assets, one costs about $<X>.
-
-The idea: title-card artwork for explainer videos about Safaricom's annual reports,
-the first step of a factory that turns report data into narrated explainers.
-
-My code: <LINK>
-
-@DataTalksClub @Nebius
-```
-
-Do not share credentials, Endpoint tokens or bucket keys. Submit the post link with the homework.
-
-## Checklist
-
-- [ ] AI Cloud promo code redeemed
-- [ ] Run once, ten assets, one startup, one model load
-- [ ] Assets saved (small PNGs)
-- [ ] Executed notebook downloaded from JupyterLab and saved in `module-01-gpu-media-worker/homework1/`, pushed to GitHub
-- [ ] Times and price recorded
-- [ ] `hw1_cost.py` run, Questions 6 and 7 filled
-- [ ] Post published and link ready
-- [ ] Form submitted
-- [ ] **Cleanup:** stop or delete every Endpoint, Job and DevLab, delete bucket data I no longer need, check Billing then Usage the next day. A stopped DevLab still bills its disk until deleted.
+A hosted API has no startup cost and no idle billing. The GPU price is a single point in time, only one run is reported, and engineering time is not counted.
