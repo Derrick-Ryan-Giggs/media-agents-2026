@@ -1,12 +1,14 @@
 # Safaricom Report Explainer Studio
 
-A media agent that turns Safaricom financial data into short narrated explainer videos. Research comes from an existing SQL + RAG system; every number in a script is checked against that evidence before any GPU time is spent. Full plan: `docs/capstone-proposal.md`.
+A planned media agent that turns Safaricom financial data into short narrated explainer videos. Research will come from an existing SQL + RAG system, and every number in a script is to be checked against that evidence before any GPU time is spent. Full plan: `docs/capstone-proposal.md`.
 
 ## Pipeline steps
 
 `research` -> `script` -> `factcheck` -> `narrate` -> `images` -> `charts` -> `assemble` -> `media_check`
 
-Each step is checkpointed per record, so a killed run resumes without redoing finished work.
+These are the planned steps. `src/studio/manifest.py` already supports per-step checkpoints and resume; the pipeline that runs the steps is not written yet.
+
+Due: 15 January 2027.
 
 ## Layout
 
@@ -17,11 +19,12 @@ Each step is checkpointed per record, so a killed run resumes without redoing fi
 | `src/studio/manifest.py` | Per-step checkpoints, resume, skip report | done, tested |
 | `src/studio/cost.py` | Cost ledger and budget cap | done, tested |
 | `src/studio/config.py` | Settings from environment | done |
+| `src/studio/steps.py` | Step names, in order | done |
 | `src/studio/storage.py` | S3-compatible object store wrapper | written, untested until credentials exist |
 | `src/studio/tools/research.py` | `sql_query`, `rag_query` | stubs (needs a decision on how to call the existing RAG app) |
-| `src/studio/tools/media.py` | Typed GPU media tools | stubs (Modules 1 and 2) |
+| `src/studio/tools/media.py` | Typed GPU media tools | stubs (planned for Module 2 onward) |
 | `evals/` | Eval suite | empty (Module 4) |
-| `docs/` | Proposal, SLO, cost report | proposal goes here |
+| `docs/` | Proposal, SLO, cost report | [proposal](docs/capstone-proposal.md) drafted; SLO and cost report not started |
 
 ## Known limits of the fact check
 
@@ -30,4 +33,8 @@ Each step is checkpointed per record, so a killed run resumes without redoing fi
 
 ## Run the tests
 
-From the repo root: `uv run pytest`
+From the repo root: `uv run pytest` (14 tests).
+
+## Early image tests
+
+Homework 1 generated [title-card artwork](../module-01-gpu-media-worker/README.md) with the planned image model.

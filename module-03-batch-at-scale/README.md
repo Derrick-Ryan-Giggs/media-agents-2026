@@ -1,6 +1,6 @@
 # Module 3: Batch Media Generation at Scale
 
-Mon 7 to Sun 13 Dec 2026.
+Mon 7 to Sun 13 Dec 2026. **Status: not started.**
 
 ## Lessons
 - [ ] Fan-out with Jobs
