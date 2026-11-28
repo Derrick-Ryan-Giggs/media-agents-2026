@@ -1,0 +1,25 @@
+[project]
+name = "media-agents-2026"
+version = "0.1.0"
+description = "Production AI Agents for Generative Media: coursework and capstone"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx",
+    "pydantic",
+    "python-dotenv",
+    "openai",   # OpenAI-compatible client for Nebius Token Factory
+    "boto3",    # S3-compatible object storage
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["capstone/tests"]
+pythonpath = ["capstone/src"]

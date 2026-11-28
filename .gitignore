@@ -1,0 +1,34 @@
+# secrets
+.env
+*.key
+*.pem
+credentials*.json
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# generated media and local outputs (never commit)
+outputs/
+assets/
+*.mp4
+*.wav
+*.mp3
+*.png
+!docs/**/*.png
+
+# model caches
+.cache/
+hf_cache/
+models/
+
+# local state
+*.db
+*.sqlite
+
+!module-01-gpu-media-worker/homework1/*.png
+
+!module-01-gpu-media-worker/homework1/*.png
