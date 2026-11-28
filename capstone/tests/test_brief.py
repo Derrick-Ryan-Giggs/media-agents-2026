@@ -1,6 +1,5 @@
 import pytest
 from pydantic import ValidationError
-
 from studio.brief import Brief
 
 
@@ -17,3 +16,8 @@ def test_bad_fiscal_year_rejected():
 def test_budget_must_be_positive():
     with pytest.raises(ValidationError):
         Brief(fiscal_year="FY2023", topic="Dividends", budget_cap_usd=0)
+
+
+def test_topic_that_slugs_to_nothing_is_rejected():
+    with pytest.raises(ValidationError):
+        Brief(fiscal_year="FY2023", topic="!!!")

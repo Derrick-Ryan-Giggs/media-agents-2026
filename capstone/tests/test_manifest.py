@@ -1,5 +1,4 @@
 import pytest
-
 from studio.manifest import Manifest
 from studio.steps import STEPS
 
@@ -53,3 +52,10 @@ def test_outputs_roundtrip(tmp_path):
     Manifest(path, "rec-3").run_step("script", lambda: {"key": "a/script.txt"})
     reloaded = Manifest(path, "rec-3")
     assert reloaded.outputs("script") == {"key": "a/script.txt"}
+
+
+def test_manifest_of_another_record_is_refused(tmp_path):
+    path = tmp_path / "m.json"
+    Manifest(path, "rec-4").run_step("script", dict)
+    with pytest.raises(ValueError):
+        Manifest(path, "rec-5")

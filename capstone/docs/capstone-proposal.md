@@ -5,62 +5,62 @@ Course: Production AI Agents for Generative Media (Nebius x DataTalks.Club), 202
 
 ## 1. Problem and User
 
-- **Who is the user or audience?** Retail investors, business students and journalists in Kenya who want to understand Safaricom's performance but find 100+ page annual report PDFs hard to read.
-- **What personalized media asset set does each run produce, and why does it matter?** For each (fiscal year, topic, audience) record the factory produces: a 1024x1024 title card image, a spoken narration of a 60-second script, and a deterministic chart drawn from the data. For a sampled subset it also produces a 5-second motion clip. Every number in the script is checked against the company's own figures before any GPU time is spent, so the explainers are fast to produce and safe to trust.
+- **Audience:** retail investors, business students and journalists in Kenya who want to understand Safaricom's performance but find 100+ page annual report PDFs hard to read.
+- **Output per record (fiscal year, topic, audience):** a 1024x1024 title card, a spoken 60-second script and a chart drawn from the data, assembled into a 16:9 explainer video. A sample of records also gets a 5-second motion clip.
+- **Why it matters:** the numbers in each script are checked against figures retrieved from the company's reports before any GPU time is spent.
 
-## 2. Input Records (`CSV` or `JSONL`)
+## 2. Input Records
 
-- **Dataset source (synthetic or your own records):** `data/records_100.jsonl`, generated from combinations of fiscal year, topic and audience over public Safaricom annual report data that already sits in my BigQuery mart tables. No personal data.
-- **Schema (`id` column + required fields):** `id`, `fiscal_year` (for example `FY2023`), `topic` (for example `M-PESA revenue growth`), `audience` (`general` or `investor`), `language` (`en`), `budget_cap_usd`. The evidence figures are not stored in the record: the agent fetches them at run time with `sql_query` and `rag_query` tools.
-- **Target batch size for the capstone:** 100 records for image and speech, with a deterministic 10-record sample (`seed=42`) escalated to video.
+- **Source:** `data/records_100.jsonl`, to be generated from combinations of fiscal year, topic and audience covered by public Safaricom annual report data in my BigQuery mart tables. No personal data.
+- **Schema:** `id` (derived from fiscal year, topic and audience), `fiscal_year` (for example `FY2023`), `topic` (for example `M-PESA revenue growth`), `audience` (`general` or `investor`), `language` (`en`), `budget_cap_usd`. Records hold no figures: the agent fetches them at run time with `sql_query` and `rag_query`.
+- **Batch size:** 100 records for image and speech, with a deterministic 10-record sample (`seed=42`) also animated.
 
-## 3. GPU Media Models (At Least Two Modalities)
+## 3. GPU Media Models
 
-| Role | Exact Model ID & Revision | Modality | Target GPU & Preset | Licence Link |
+| Role | Model ID and revision | Output | GPU and preset | Licence |
 |---|---|---|---|---|
-| `image` | `Efficient-Large-Model/Sana_1600M_1024px_diffusers` (revision: pin the commit hash from the model page before submission) | Text-to-image (`1024x1024` PNG title card) | `gpu-l40s-a` (`1gpu-8vcpu-32gb`) | [Apache-2.0](https://huggingface.co/Efficient-Large-Model/Sana_1600M_1024px_diffusers/blob/main/LICENSE) |
-| `speech` | `hexgrad/Kokoro-82M` (revision: pin the commit hash) | Text-to-speech (`MP3` narration) | `gpu-l40s-a` (`1gpu-8vcpu-32gb`) | [Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M) |
-| `video` (optional) | `Wan-AI/Wan2.2-TI2V-5B-Diffusers` (revision: pin the commit hash) | Image/text-to-video (`832x480` MP4, 5 s) | `gpu-l40s-a` (`1gpu-8vcpu-32gb`) | [Apache-2.0](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers) |
+| `image` | `Efficient-Large-Model/Sana_1600M_1024px_diffusers`<br>`ac0da2ff55fbe434795be0dce883042e4d49e2fc` | 1024x1024 PNG | `gpu-l40s-a`, `1gpu-8vcpu-32gb` | [Apache-2.0](https://huggingface.co/Efficient-Large-Model/Sana_1600M_1024px_diffusers), see note |
+| `speech` | `hexgrad/Kokoro-82M`<br>`f3ff3571791e39611d31c381e3a41a3af07b4987` | MP3 narration | `gpu-l40s-a`, `1gpu-8vcpu-32gb` | [Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M) |
+| `video` (optional) | `Wan-AI/Wan2.2-TI2V-5B-Diffusers`<br>`b8fff7315c768468a5333511427288870b2e9635` | 832x480 MP4, 5 s | `gpu-l40s-a`, `1gpu-8vcpu-32gb` | [Apache-2.0](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers) |
 
-Charts are drawn on CPU with matplotlib from the SQL results, never by an image model, because diffusion models garble numbers.
+**Licence note for Sana:** the model card tags the weights Apache-2.0, also says the model is "intended for research purposes only", and applies Google's Gemma terms to its text encoder. This capstone is coursework. Any other use needs those terms reviewed first.
 
-## 4. Pipeline & Quality Checks
+Charts are drawn on CPU with matplotlib from the SQL results, never by an image model.
 
-- **Brief → Planner (LLM) → GPU Tools → Judge/Checks → Object Storage:**
-  1. **Plan (`llm`, Nebius Token Factory):** reads the brief and decides which figures it needs.
-  2. **Research (CPU tools):** `sql_query` (BigQuery marts) and `rag_query` (annual report passages) return the evidence.
-  3. **Script and fact check (gate before any GPU spend):** the LLM writes a 60-second script as structured JSON (`script`, `image_prompt`, `motion_prompt`), citing which tool call supplied each number. A deterministic check then confirms every number in the script appears in the evidence. Failures go back to the writer, up to 2 retries.
-  4. **Image (`image`) + judge:** renders the title card.
-  5. **Narration (`speech`):** synthesizes the script once the fact check passes.
-  6. **Animation (`video`):** runs only for the 10 sampled records whose image passed the judge.
-  7. **Assemble and store:** title card, chart and narration are assembled into a video with ffmpeg and written to object storage with a manifest and cost record.
-- **Which step runs asynchronously (Job or ticketed video generation)?** Image, speech and video all run as sharded GPU Jobs, with video as its own Job on the 10 sampled records. Each step is checkpointed per record in the manifest, so a killed run resumes without redoing finished work.
-- **Two observable acceptance criteria the judge/check will enforce before accepting an asset:**
-  1. **Numeric faithfulness:** 100% of the numbers in the script appear in the evidence returned by the tools (deterministic check, run before any GPU call).
-  2. **Clean title card:** the image contains no readable text or watermark (multimodal judge). The image model is only used for artwork, because text and numbers come from the deterministic chart and the narration. Failed images retry up to 2 times.
+## 4. Pipeline and Quality Checks
 
-## 5. Initial Budget Estimate (Using the Lesson 1.5 Cost Model)
+Brief, then planner (LLM), research, script and checks, GPU generation, assembly, object storage.
 
-These figures reuse the course's Module 1 `gpu-l40s-a` baseline from the filled example, because the same three models and the same batch sizes apply. They are a placeholder and will be replaced with my own Module 1 measurements.
+1. **Plan** (LLM on Nebius Token Factory): decide which figures the brief needs.
+2. **Research** (CPU): `sql_query` (BigQuery marts) and `rag_query` (annual report passages) return the evidence.
+3. **Script and fact check** (before any GPU spend): the LLM returns JSON with `script`, `image_prompt` and `motion_prompt`, citing the tool call behind each number. A deterministic check rejects unsupported figures, with up to 2 rewrites.
+4. **Image and judge:** render the title card.
+5. **Narration:** synthesize the approved script.
+6. **Animation:** only the 10 sampled records whose image passed the judge.
+7. **Assemble and store:** draw the chart, combine the assets with ffmpeg, and write them to object storage with a manifest and cost record.
 
-- **GPU hourly rate (`$/h`) and source link:** `$1.5484/h` (`rate = $0.0004301/s`), `gpu-l40s-a`, taken from the course's filled example. I will replace it with the rate shown in the Nebius AI Cloud console for my account.
-- **Marginal cost per asset (`c = rate × t_gen`) for each model:**
-  - `image`: `$0.0004301 × 4.42 s = $0.0019`
-  - `speech`: `$0.0004301 × 1.88 s = $0.0008`
-  - `video`: `$0.0004301 × 157.49 s = $0.0677`
-- **Fixed startup + load overhead (`F = rate × (t_start + t_ready)`) per worker run:**
-  - `image`: `$0.1140`
-  - `speech`: `$0.1042`
-  - `video`: `$0.0004301 × 722.20 s = $0.3106`
-- **Estimated total GPU cost for the capstone batch (100 image/speech records + 10 video records + ~20% retry allowance):**
-  - 100 images (+20% retries = 120 generations) across 2 shard Jobs: `2 × $0.1140 + 120 × $0.0019 = $0.2280 + $0.2281 = $0.4561`
-  - 100 voice clips across 1 shard Job: `$0.1042 + 100 × $0.0008 = $0.1042 + $0.0809 = $0.1851`
-  - 10 videos across 2 shard Jobs: `2 × $0.3106 + 10 × $0.0677 = $0.6212 + $0.6774 = $1.2986`
-  - **Total: about $1.94**, within a `$5.00` capstone run budget.
-- **LLM cost:** planner and script-writer calls run on Nebius Token Factory and are tracked per record in the cost ledger. They are small next to the GPU line and not included in the total above.
+**Asynchronous steps:** image, speech and video run as GPU Jobs (image and video in 2 shards, speech in 1). A per-record manifest checkpoints each step so a killed run can resume.
 
-## Open items before submission
+**Acceptance criteria:**
 
-- Pin the exact model revisions (commit hashes).
-- Replace the placeholder rate and timings with my own Module 1 measurements.
-- Confirm the GPU preset names in my Nebius account.
+1. **Numeric faithfulness:** every number written in digits in the script appears in the retrieved evidence, with the same unit where the script states one. The check does not confirm that a number belongs to the right year or metric, so sampled scripts are also reviewed.
+2. **Clean title card:** a multimodal judge finds no readable text or watermark. Failed images are retried up to 2 times.
+
+## 5. Budget Estimate
+
+Rate: `$1.57/h` (`$0.0004361/s`), the regular `gpu-l40s-a` price I used in Module 1. Marginal cost `c = rate x t_gen`; fixed cost per worker run `F = rate x (t_start + t_ready)`.
+
+| Model | t_gen (s) | t_start + t_ready (s) | c | F | Source of timings |
+|---|---|---|---|---|---|
+| image | 1.3815 | 825.9 | $0.00060 | $0.3602 | [my Module 1 run](../../module-01-gpu-media-worker/README.md): generation and 165.9 s load measured, 660 s startup estimated on a DevLab |
+| speech | 1.88 | 242.3 | $0.00082 | $0.1057 | course filled example, not yet measured by me |
+| video | 157.49 | 722.2 | $0.06868 | $0.3150 | course filled example, not yet measured by me |
+
+| Batch | Calculation | Cost |
+|---|---|---|
+| Images: 100 plus 20% retries, 2 Jobs | 2 x F + 120 x c | $0.79 |
+| Narration: 100 clips, 1 Job | F + 100 x c | $0.19 |
+| Video: 10 clips, 2 Jobs | 2 x F + 10 x c | $1.32 |
+| **Total GPU** | | **$2.30** |
+
+The run budget is `$5.00`. Retries are budgeted for images only. LLM calls and storage are not in this total; LLM calls will be recorded in the cost ledger.

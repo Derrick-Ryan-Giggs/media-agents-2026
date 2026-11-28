@@ -1,5 +1,4 @@
 import pytest
-
 from studio.cost import BudgetExceeded, CostLedger
 
 

@@ -1,19 +1,19 @@
 """Settings read from environment variables (see .env.example)."""
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from dotenv import load_dotenv
 
 
 @dataclass(frozen=True)
 class Settings:
-    nebius_api_key: str
+    nebius_api_key: str = field(repr=False)
     nebius_base_url: str
     s3_endpoint_url: str
     s3_bucket: str
-    s3_access_key_id: str
-    s3_secret_access_key: str
+    s3_access_key_id: str = field(repr=False)
+    s3_secret_access_key: str = field(repr=False)
     s3_region: str
     rag_app_url: str
     budget_cap_usd: float
@@ -30,5 +30,5 @@ class Settings:
             s3_secret_access_key=os.getenv("S3_SECRET_ACCESS_KEY", ""),
             s3_region=os.getenv("S3_REGION", ""),
             rag_app_url=os.getenv("RAG_APP_URL", ""),
-            budget_cap_usd=float(os.getenv("BUDGET_CAP_USD", "0.50")),
+            budget_cap_usd=float(os.getenv("BUDGET_CAP_USD") or "0.50"),
         )

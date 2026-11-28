@@ -1,4 +1,4 @@
-"""Typed GPU media tools. Stubs until Modules 1 and 2.
+"""Typed GPU media tools. Not implemented yet.
 
 Each tool will submit a Nebius Job or call an Endpoint, write its output to object
 storage and return the key plus timing and cost, so the manifest and cost ledger
@@ -17,8 +17,8 @@ class MediaResult(BaseModel):
 
 class ImageRequest(BaseModel):
     prompt: str
-    width: int = 1280
-    height: int = 720
+    width: int = 1024
+    height: int = 1024
     seed: int = 0
 
 
@@ -29,12 +29,12 @@ class NarrationRequest(BaseModel):
 
 
 def generate_image(req: ImageRequest) -> MediaResult:
-    raise NotImplementedError("Module 1: image model on a Nebius Job or Endpoint")
+    raise NotImplementedError("Image model on a Nebius Job or Endpoint")
 
 
 def narrate(req: NarrationRequest) -> MediaResult:
-    raise NotImplementedError("Module 1: TTS model on a Nebius Job or Endpoint")
+    raise NotImplementedError("TTS model on a Nebius Job or Endpoint")
 
 
 def transcribe(audio_key: str) -> str:
-    raise NotImplementedError("Module 4: Whisper for the narration check")
+    raise NotImplementedError("Whisper for the narration check")

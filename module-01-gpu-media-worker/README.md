@@ -29,7 +29,9 @@ Title-card artwork for short explainer videos about Safaricom's annual reports. 
 | Median generation time | 1.38 s |
 | Peak VRAM | 10.91 GB |
 
-Files: [executed notebook](homework1/nb-first-generation-devlab.ipynb), [summary.json](homework1/summary.json).
+Files: [executed notebook](homework1/nb-first-generation-devlab.ipynb), [summary.json](homework1/summary.json), [hw1_cost.py](homework1/hw1_cost.py).
+
+The notebook is the course's first-generation lesson notebook. My ten images come from its last code cell.
 
 ## Prompts
 
@@ -58,6 +60,14 @@ Startup time is **estimated at 660 s** from the console times of an earlier DevL
 - Marginal cost per asset: c = price per second x median generation time = $0.00060
 - Cost per asset at N assets: c + F / N
 - **Cost per asset at N = 1000: $0.00096**
+
+Reproduce from the repo root (standard library only):
+
+```
+python3 module-01-gpu-media-worker/homework1/hw1_cost.py --rate-per-hour 1.57 \
+  --t-start 660 --t-ready 165.9 --api-price 0.001048576 \
+  --gen 1.362 1.373 1.384 1.374 1.372 1.39 1.383 1.394 1.389 1.38
+```
 
 ## Self-hosting breakeven
 

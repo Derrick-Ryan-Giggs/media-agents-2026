@@ -4,8 +4,9 @@ import json
 import os
 import tempfile
 import time
+from collections.abc import Callable
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 
 class Manifest:
@@ -17,6 +18,11 @@ class Manifest:
         self.ran: list[str] = []
         if self.path.exists():
             data = json.loads(self.path.read_text())
+            if data.get("record_id") != record_id:
+                raise ValueError(
+                    f"{self.path} belongs to record {data.get('record_id')!r}, "
+                    f"not {record_id!r}"
+                )
             self.steps = data.get("steps", {})
 
     def is_done(self, step: str) -> bool:

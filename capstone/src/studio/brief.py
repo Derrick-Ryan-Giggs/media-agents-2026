@@ -3,7 +3,7 @@
 import re
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 def slugify(text: str) -> str:
@@ -16,7 +16,14 @@ class Brief(BaseModel):
     audience: Literal["general", "investor"] = "general"
     format: str = "60s-16x9"
     budget_cap_usd: float = Field(default=0.50, gt=0)
-    language: str = "en"
+    language: Literal["en"] = "en"
+
+    @field_validator("topic")
+    @classmethod
+    def topic_must_have_letters_or_digits(cls, topic: str) -> str:
+        if not slugify(topic):
+            raise ValueError("topic needs at least one letter or digit")
+        return topic
 
     @property
     def record_id(self) -> str:
