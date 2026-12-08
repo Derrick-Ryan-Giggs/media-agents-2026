@@ -20,6 +20,11 @@ dev = [
 [tool.uv]
 package = false
 
+[tool.uv.workspace]
+members = [
+    "module-02-media-agent",
+]
+
 [tool.pytest.ini_options]
 testpaths = ["capstone/tests"]
 pythonpath = ["capstone/src"]
