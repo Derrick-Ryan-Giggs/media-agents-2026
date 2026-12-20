@@ -1,0 +1,132 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "All 200 orders drawn in 9 Jobs; no limit was breached (70 of 200 reviewed pictures passed).",
+  "job_ids": [
+    "aijob-e00av5h43h3azj4n50",
+    "aijob-e00vhvdv2dyysh1arx",
+    "aijob-e00jd6jj68g98yxqv3",
+    "aijob-e00h4sbvevatc12h9r",
+    "aijob-e00pwmqcjkan1g0kzg",
+    "aijob-e00zv9yccq6rfkbbd7",
+    "aijob-e00mca3bwx8sbnsne4",
+    "aijob-e00wtmc5shxv1wzyv9",
+    "aijob-e00e6es4y7a8w97jdm"
+  ],
+  "peak_parallel_jobs": 1,
+  "actual_wall_min": 84.1,
+  "total_cost_usd": 2.1673,
+  "accepted_illustrations": 70,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0,
+  "details": {
+    "idea": "birthday storybook scene per child, one gift per picture",
+    "worker": "Module 1 worker, --step text --step illustration, Sana on gpu-h100-sxm, Spot",
+    "judge_model": "google/gemma-3-27b-it",
+    "limits_chosen_before_launch": {
+      "budget_usd": 6.0,
+      "deadline_min": 240,
+      "min_pass_rate": 0.3,
+      "floor_after_reviews": 50
+    },
+    "review_per_group": 25,
+    "spot_usd_per_hour_assumed": 2.07,
+    "gpu_usd": 2.1522,
+    "judge_usd": 0.015115,
+    "pass_rate": 0.35,
+    "verdicts": {
+      "PASS": 70,
+      "RETRY": 130
+    },
+    "jobs": [
+      {
+        "label": "g01-first",
+        "job_id": "aijob-e00av5h43h3azj4n50",
+        "state": "CANCELLED",
+        "seconds": 487.6
+      },
+      {
+        "label": "g01-resume",
+        "job_id": "aijob-e00vhvdv2dyysh1arx",
+        "state": "COMPLETED",
+        "seconds": 401.0
+      },
+      {
+        "label": "g02",
+        "job_id": "aijob-e00jd6jj68g98yxqv3",
+        "state": "COMPLETED",
+        "seconds": 409.8
+      },
+      {
+        "label": "g03",
+        "job_id": "aijob-e00h4sbvevatc12h9r",
+        "state": "COMPLETED",
+        "seconds": 409.3
+      },
+      {
+        "label": "g04",
+        "job_id": "aijob-e00pwmqcjkan1g0kzg",
+        "state": "COMPLETED",
+        "seconds": 406.4
+      },
+      {
+        "label": "g05",
+        "job_id": "aijob-e00zv9yccq6rfkbbd7",
+        "state": "COMPLETED",
+        "seconds": 405.4
+      },
+      {
+        "label": "g06",
+        "job_id": "aijob-e00mca3bwx8sbnsne4",
+        "state": "COMPLETED",
+        "seconds": 406.2
+      },
+      {
+        "label": "g07",
+        "job_id": "aijob-e00wtmc5shxv1wzyv9",
+        "state": "COMPLETED",
+        "seconds": 411.1
+      },
+      {
+        "label": "g08",
+        "job_id": "aijob-e00e6es4y7a8w97jdm",
+        "state": "COMPLETED",
+        "seconds": 406.2
+      }
+    ],
+    "resume_checks": {
+      "originals_unchanged": true,
+      "resume_drew_only_missing_orders": true
+    },
+    "note": null
+  }
+}

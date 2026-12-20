@@ -1,0 +1,2062 @@
+{
+  "config": {
+    "budget_usd": 6.0,
+    "deadline_min": 240,
+    "estimated_job_min": 8.0,
+    "floor_after_reviews": 50,
+    "judge_usd_per_million_in": 0.1,
+    "judge_usd_per_million_out": 0.3,
+    "min_pass_rate": 0.3,
+    "review_per_group": 25,
+    "spot_usd_per_hour": 2.07
+  },
+  "ended_at": "2026-12-19T16:37:40.014141+00:00",
+  "first_created_at": "2026-12-19T15:13:35.980319Z",
+  "groups": {
+    "g01-first": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05"
+    ],
+    "g01-resume": [
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "g02": [
+      "k26",
+      "k27",
+      "k28",
+      "k29",
+      "k30",
+      "k31",
+      "k32",
+      "k33",
+      "k34",
+      "k35",
+      "k36",
+      "k37",
+      "k38",
+      "k39",
+      "k40",
+      "k41",
+      "k42",
+      "k43",
+      "k44",
+      "k45",
+      "k46",
+      "k47",
+      "k48",
+      "k49",
+      "k50"
+    ],
+    "g03": [
+      "k51",
+      "k52",
+      "k53",
+      "k54",
+      "k55",
+      "k56",
+      "k57",
+      "k58",
+      "k59",
+      "k60",
+      "k61",
+      "k62",
+      "k63",
+      "k64",
+      "k65",
+      "k66",
+      "k67",
+      "k68",
+      "k69",
+      "k70",
+      "k71",
+      "k72",
+      "k73",
+      "k74",
+      "k75"
+    ],
+    "g04": [
+      "k76",
+      "k77",
+      "k78",
+      "k79",
+      "k80",
+      "k81",
+      "k82",
+      "k83",
+      "k84",
+      "k85",
+      "k86",
+      "k87",
+      "k88",
+      "k89",
+      "k90",
+      "k91",
+      "k92",
+      "k93",
+      "k94",
+      "k95",
+      "k96",
+      "k97",
+      "k98",
+      "k99",
+      "k100"
+    ],
+    "g05": [
+      "k101",
+      "k102",
+      "k103",
+      "k104",
+      "k105",
+      "k106",
+      "k107",
+      "k108",
+      "k109",
+      "k110",
+      "k111",
+      "k112",
+      "k113",
+      "k114",
+      "k115",
+      "k116",
+      "k117",
+      "k118",
+      "k119",
+      "k120",
+      "k121",
+      "k122",
+      "k123",
+      "k124",
+      "k125"
+    ],
+    "g06": [
+      "k126",
+      "k127",
+      "k128",
+      "k129",
+      "k130",
+      "k131",
+      "k132",
+      "k133",
+      "k134",
+      "k135",
+      "k136",
+      "k137",
+      "k138",
+      "k139",
+      "k140",
+      "k141",
+      "k142",
+      "k143",
+      "k144",
+      "k145",
+      "k146",
+      "k147",
+      "k148",
+      "k149",
+      "k150"
+    ],
+    "g07": [
+      "k151",
+      "k152",
+      "k153",
+      "k154",
+      "k155",
+      "k156",
+      "k157",
+      "k158",
+      "k159",
+      "k160",
+      "k161",
+      "k162",
+      "k163",
+      "k164",
+      "k165",
+      "k166",
+      "k167",
+      "k168",
+      "k169",
+      "k170",
+      "k171",
+      "k172",
+      "k173",
+      "k174",
+      "k175"
+    ],
+    "g08": [
+      "k176",
+      "k177",
+      "k178",
+      "k179",
+      "k180",
+      "k181",
+      "k182",
+      "k183",
+      "k184",
+      "k185",
+      "k186",
+      "k187",
+      "k188",
+      "k189",
+      "k190",
+      "k191",
+      "k192",
+      "k193",
+      "k194",
+      "k195",
+      "k196",
+      "k197",
+      "k198",
+      "k199",
+      "k200"
+    ]
+  },
+  "jobs": {
+    "g01-first": "aijob-e00av5h43h3azj4n50",
+    "g01-resume": "aijob-e00vhvdv2dyysh1arx",
+    "g02": "aijob-e00jd6jj68g98yxqv3",
+    "g03": "aijob-e00h4sbvevatc12h9r",
+    "g04": "aijob-e00pwmqcjkan1g0kzg",
+    "g05": "aijob-e00zv9yccq6rfkbbd7",
+    "g06": "aijob-e00mca3bwx8sbnsne4",
+    "g07": "aijob-e00wtmc5shxv1wzyv9",
+    "g08": "aijob-e00e6es4y7a8w97jdm"
+  },
+  "reviews": {
+    "k01": {
+      "label": "g01-first",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k02": {
+      "label": "g01-first",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which constitutes lettering and therefore violates the 'Must not show' rule."
+      ],
+      "tokens_in": 407,
+      "tokens_out": 76,
+      "verdict": "RETRY"
+    },
+    "k03": {
+      "label": "g01-first",
+      "reasons": [
+        "The prompt asked for a *kit* but the image shows a fully assembled robot. The child is interacting with a completed robot, not building from a kit.",
+        "The prompt specified a 9-year-old child, but the child appears younger.",
+        "The prompt asked for an acacia tree, but the tree in the image doesn't strongly resemble an acacia tree."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 154,
+      "verdict": "RETRY"
+    },
+    "k04": {
+      "label": "g01-first",
+      "reasons": [],
+      "tokens_in": 406,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k05": {
+      "label": "g01-first",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k06": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k07": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a signature visible in the bottom right corner of the image. This is a logo and violates the 'Must not show' rule."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 149,
+      "verdict": "RETRY"
+    },
+    "k08": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 20,
+      "verdict": "PASS"
+    },
+    "k09": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a logo in the bottom right corner of the image.",
+        "The age of the child is not explicitly stated, but appears younger than 6 years old."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 106,
+      "verdict": "RETRY"
+    },
+    "k10": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 405,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k100": {
+      "label": "g04",
+      "reasons": [
+        "The prompt asks for a 'planetarium' to be used, but the image shows a child interacting with planets (spheres representing planets). A planetarium is a device that *projects* planets and stars, not the planets themselves.",
+        "The child is around 7 years old, as requested, but the prompt asks for a child *using* a planetarium. The child is holding a planet, not operating a planetarium."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 219,
+      "verdict": "RETRY"
+    },
+    "k101": {
+      "label": "g05",
+      "reasons": [
+        "The subject is a child, not a teenager (around 16 years old as specified in the brief).",
+        "The style is not soft and painterly, it's more illustrative and digital looking."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 162,
+      "verdict": "RETRY"
+    },
+    "k102": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifically requests 'tracks' to be shown in use, but the image depicts a child walking on a wooden jetty. Tracks are missing.",
+        "The age of the child appears to be around 8-10 years old, not 14."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 171,
+      "verdict": "RETRY"
+    },
+    "k103": {
+      "label": "g05",
+      "reasons": [
+        "The child is interacting with a tackle box, but is not *using* it in a way that suggests fishing or its intended purpose. It's just standing near it.",
+        "The style is not soft and painterly, it's very polished and digital looking."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 175,
+      "verdict": "RETRY"
+    },
+    "k104": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifically requests the child to be *using science experiments*, but the image only shows a child with balloons. There are no visible science experiments.",
+        "While the child is present, they are not *using* the requested item (science experiments)."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 151,
+      "verdict": "RETRY"
+    },
+    "k105": {
+      "label": "g05",
+      "reasons": [
+        "The child is not using a scrapbook. The prompt specifically states the child should be *joyfully using a scrapbook*.",
+        "While the scene is sunny and in a garden, the child is jumping for joy rather than engaged with the scrapbook activity."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 196,
+      "verdict": "RETRY"
+    },
+    "k106": {
+      "label": "g05",
+      "reasons": [
+        "The teenager is *holding* beads, but not *using* them. The brief specifically asks for the teenager to be 'joyfully using beads'.",
+        "The teenager appears to be around 13-14 years old, not 18."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 230,
+      "verdict": "RETRY"
+    },
+    "k107": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k108": {
+      "label": "g05",
+      "reasons": [
+        "The child is not *using* the bookcase, they are simply *near* it. The prompt specifically asks for the child to be joyfully *using* the bookcase.",
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 171,
+      "verdict": "RETRY"
+    },
+    "k109": {
+      "label": "g05",
+      "reasons": [
+        "The child appears younger than 12 years old, looking closer to 7-8.",
+        "The 'sports equipment' is a butterfly net. While technically sports-related, it's not the typical sports equipment one would expect (ball, bat, racket, etc.).",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 225,
+      "verdict": "RETRY"
+    },
+    "k11": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k110": {
+      "label": "g05",
+      "reasons": [
+        "The teenager doesn't appear 'joyfully' using the kit - their expression is more focused/concentrated. The brief asks for 'joyfully'.",
+        "The jewelry making kit is present, but it's not very prominent. It's a bit lost amongst the other items on the jetty. It needs to be more clearly the focus of the activity.",
+        "The age of the teenager is ambiguous. They look younger than 16."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 266,
+      "verdict": "RETRY"
+    },
+    "k111": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifically requests the child to be *using tracks*, but the image shows a child running in a market square with no tracks visible.",
+        "While the child is present, they are not interacting with the requested item (tracks)."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 128,
+      "verdict": "RETRY"
+    },
+    "k112": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifically requests a 'star chart' to be used by the child, but the image shows the child holding stars, not a chart. This is the primary issue.",
+        "While the image meets the 'Must not show' criteria, it fails to fulfill the core requirement of showing the star chart."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 144,
+      "verdict": "RETRY"
+    },
+    "k113": {
+      "label": "g05",
+      "reasons": [
+        "The child appears much younger than 12 years old \u2013 more like 6-8.",
+        "The science experiments are minimal (just two beakers). The prompt asks for the child 'joyfully using science experiments' which implies more than just observing two beakers. It needs to be more active and engaging.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 257,
+      "verdict": "RETRY"
+    },
+    "k114": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k115": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k116": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k117": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k118": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k119": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifies a single RC helicopter, but the image shows two.",
+        "The prompt asks for the child to be *using* the helicopter, but the image shows the child running *with* helicopters flying above, not actively controlling one."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 166,
+      "verdict": "RETRY"
+    },
+    "k12": {
+      "label": "g01-resume",
+      "reasons": [
+        "The child appears younger than 11 years old. They look closer to 6-8.",
+        "There is a signature in the bottom right corner which could be considered a logo or lettering."
+      ],
+      "tokens_in": 405,
+      "tokens_out": 127,
+      "verdict": "RETRY"
+    },
+    "k120": {
+      "label": "g05",
+      "reasons": [
+        "The child appears much younger than 10 years old. They look closer to 5-6.",
+        "The child is wearing a crown, not a princess dress. While related, it doesn't fulfill the 'using princess dress' requirement.",
+        "The style is painterly, but it's more detailed and less 'soft' than the brief suggests. It's leaning towards a more polished digital painting style."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 223,
+      "verdict": "RETRY"
+    },
+    "k121": {
+      "label": "g05",
+      "reasons": [
+        "The age of the child appears to be closer to 10-12 years old, not 14. The brief specifically requests a teenager, about 14 years old.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 134,
+      "verdict": "RETRY"
+    },
+    "k122": {
+      "label": "g05",
+      "reasons": [
+        "The prompt specifies *one* child, but the illustration shows two.",
+        "The prompt specifies a reading lamp, but the child is holding a small handheld light, not a reading lamp.",
+        "There is a signature in the bottom right corner, which could be considered lettering/a logo."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 161,
+      "verdict": "RETRY"
+    },
+    "k123": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k124": {
+      "label": "g05",
+      "reasons": [],
+      "tokens_in": 404,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k125": {
+      "label": "g05",
+      "reasons": [
+        "The child is not *using* fabric, they are simply standing on a hill. The prompt specifically requests the child to be joyfully using fabric.",
+        "The age of the child appears to be much younger than 11 years old."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 162,
+      "verdict": "RETRY"
+    },
+    "k126": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k127": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 25,
+      "verdict": "PASS"
+    },
+    "k128": {
+      "label": "g06",
+      "reasons": [
+        "The child appears much younger than 10 years old. They look closer to 5-6.",
+        "There are initials/signature in the bottom right corner which could be considered lettering."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 193,
+      "verdict": "RETRY"
+    },
+    "k129": {
+      "label": "g06",
+      "reasons": [
+        "The subject appears to be a child, around 8-10 years old, not a teenager (about 14 years old) as specified in the brief.",
+        "The tackle box is present, but it's a red toolbox-style box, not a typical tackle box used for fishing."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 183,
+      "verdict": "RETRY"
+    },
+    "k13": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 404,
+      "tokens_out": 19,
+      "verdict": "PASS"
+    },
+    "k130": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k131": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k132": {
+      "label": "g06",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The child is not actively *using* the art supplies, they are just surrounded by them."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 115,
+      "verdict": "RETRY"
+    },
+    "k133": {
+      "label": "g06",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (around 16 years old) as specified in the brief.",
+        "The subject is joyfully *using* a karaoke machine, but the machine is very small and appears more like a portable speaker with a microphone. It doesn't convey the full 'karaoke machine' experience (screen, controls, etc.).",
+        "The style is not particularly 'soft painterly' - it's quite crisp and digital looking."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 261,
+      "verdict": "RETRY"
+    },
+    "k134": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k135": {
+      "label": "g06",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image. This violates the 'Must not show' requirement of 'no logos'."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 148,
+      "verdict": "RETRY"
+    },
+    "k136": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k137": {
+      "label": "g06",
+      "reasons": [
+        "The child appears to be significantly younger than 11 years old. They look closer to 6-8.",
+        "The tiara is very small and blends into the hair. It's not prominently 'used' or 'joyfully using' as requested."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 183,
+      "verdict": "RETRY"
+    },
+    "k138": {
+      "label": "g06",
+      "reasons": [
+        "There is a small logo/signature in the bottom right corner of the image. This violates the 'Must not show' requirement of 'no logos'."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 99,
+      "verdict": "RETRY"
+    },
+    "k139": {
+      "label": "g06",
+      "reasons": [
+        "The teenager is not *using* fabric. The prompt specifically states they should be joyfully using fabric, but the image shows them simply standing under a tree.",
+        "The age is off. The character appears much younger than 17."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 172,
+      "verdict": "RETRY"
+    },
+    "k14": {
+      "label": "g01-resume",
+      "reasons": [
+        "The child is standing *beside* a dollhouse, not *using* it. The prompt specifically asks for the child to be 'joyfully using a dollhouse'.",
+        "The dollhouse is a full-sized house, not a dollhouse. The prompt specifically asks for a dollhouse."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 202,
+      "verdict": "RETRY"
+    },
+    "k140": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 405,
+      "tokens_out": 29,
+      "verdict": "PASS"
+    },
+    "k141": {
+      "label": "g06",
+      "reasons": [
+        "The illustration does not show a dollhouse being used. The child is standing on a hill overlooking a village, but there is no dollhouse present in the scene.",
+        "The prompt specifically requests the child to be *using* a dollhouse."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 158,
+      "verdict": "RETRY"
+    },
+    "k142": {
+      "label": "g06",
+      "reasons": [
+        "There are initials/signature in the bottom right corner which is lettering.",
+        "The child is on a jetty, not *beside* a calm lake as requested."
+      ],
+      "tokens_in": 398,
+      "tokens_out": 127,
+      "verdict": "RETRY"
+    },
+    "k143": {
+      "label": "g06",
+      "reasons": [
+        "The prompt specifically requests a **reading lamp**, and the illustration shows the child reading a book in a market square with natural light, but no lamp is present.",
+        "While the scene is lively and colorful, it doesn't explicitly show the child *using* a reading lamp."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 179,
+      "verdict": "RETRY"
+    },
+    "k144": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k145": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k146": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k147": {
+      "label": "g06",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k148": {
+      "label": "g06",
+      "reasons": [
+        "The child appears much younger than 12 years old. They look closer to 6-8.",
+        "While the child *is* using a book, it's not explicitly a 'nature guide'. It's just a book with a green cover.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 405,
+      "tokens_out": 161,
+      "verdict": "RETRY"
+    },
+    "k149": {
+      "label": "g06",
+      "reasons": [
+        "The prompt specifically requests the child to be *using* superhero action figures, but the image only shows a child *with* a superhero symbol on their shirt. There are no action figures visible.",
+        "While the image is beautiful and meets most of the criteria, it fails on a key element of the brief."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 185,
+      "verdict": "RETRY"
+    },
+    "k15": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The age of the child appears to be closer to 8-10 years old, rather than the requested 12 years old."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 141,
+      "verdict": "RETRY"
+    },
+    "k150": {
+      "label": "g06",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (around 15 years old) as specified in the brief.",
+        "The subject does not appear 'joyfully' using the fishing rod - their posture is neutral."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 158,
+      "verdict": "RETRY"
+    },
+    "k151": {
+      "label": "g07",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k152": {
+      "label": "g07",
+      "reasons": [
+        "The subject is a child, not a teenager (about 16 years old as specified in the brief).",
+        "The recipe book is visible, but it's not clear the subject is *using* it - they are just holding it open."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 167,
+      "verdict": "RETRY"
+    },
+    "k153": {
+      "label": "g07",
+      "reasons": [
+        "The child appears to be around 8-10 years old, not 12. While technically a 'child', it doesn't meet the brief's age specification of 'about 12 years old'.",
+        "There is a signature/initials in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 210,
+      "verdict": "RETRY"
+    },
+    "k154": {
+      "label": "g07",
+      "reasons": [
+        "The age of the person is incorrect. The brief asks for an 18-year-old teenager, but the illustration shows a child, likely around 8-10 years old.",
+        "The person is not *joyfully* using the scrapbook. They are simply looking at it.",
+        "The scrapbook is not clearly visible. It's hard to tell if they are even using a scrapbook, or just a book."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 201,
+      "verdict": "RETRY"
+    },
+    "k155": {
+      "label": "g07",
+      "reasons": [
+        "There is lettering/a signature in the bottom right corner of the image."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 74,
+      "verdict": "RETRY"
+    },
+    "k156": {
+      "label": "g07",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (about 18 years old) as specified in the brief.",
+        "There is a logo visible on the basketball."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 208,
+      "verdict": "RETRY"
+    },
+    "k157": {
+      "label": "g07",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k158": {
+      "label": "g07",
+      "reasons": [
+        "The age of the child appears to be around 10-12 years old, not a teenager (about 16 years old) as specified in the brief.",
+        "The style is not 'soft painterly' - it's more digital painting with sharp details."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 166,
+      "verdict": "RETRY"
+    },
+    "k159": {
+      "label": "g07",
+      "reasons": [
+        "The age of the teenager is off. The character appears to be around 12-13 years old, not 17.",
+        "While the scene is lively, the market square doesn't have *striped* awnings as specifically requested."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 159,
+      "verdict": "RETRY"
+    },
+    "k16": {
+      "label": "g01-resume",
+      "reasons": [
+        "The child is holding a pen, but there are very few visible art supplies. The prompt specifically asks for the child to be *using* art supplies, and the current image only shows a few scattered around on the ground. It's not clear they are actively being used.",
+        "The art supplies on the ground are minimal and not prominently featured. More variety and a clearer indication of use are needed."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 188,
+      "verdict": "RETRY"
+    },
+    "k160": {
+      "label": "g07",
+      "reasons": [
+        "The prompt specifically requests a star *chart*, but the illustration does not show one. The child is reaching for stars in the sky and holding balloons, but there is no chart present.",
+        "The child appears younger than 5 years old."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 146,
+      "verdict": "RETRY"
+    },
+    "k161": {
+      "label": "g07",
+      "reasons": [
+        "The subject appears to be a child, around 8-10 years old, not a teenager (about 16 years old) as specified in the brief.",
+        "The subject is not joyfully *using* the guitar, but rather holding it and smiling. More action is needed to convey 'using' the guitar (e.g., strumming, fingers on the fretboard)."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 192,
+      "verdict": "RETRY"
+    },
+    "k162": {
+      "label": "g07",
+      "reasons": [
+        "There is a signature visible in the bottom right corner of the image. This is a logo and violates the 'Must not show' rule.",
+        "The age of the child appears to be younger than 12 years old."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 175,
+      "verdict": "RETRY"
+    },
+    "k163": {
+      "label": "g07",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k164": {
+      "label": "g07",
+      "reasons": [
+        "The child is wearing sneakers, not dance shoes.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 88,
+      "verdict": "RETRY"
+    },
+    "k165": {
+      "label": "g07",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k166": {
+      "label": "g07",
+      "reasons": [
+        "The age of the child appears to be around 8-10 years old, not 15.",
+        "The jetty is a floating dock, not a wooden jetty as requested."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 120,
+      "verdict": "RETRY"
+    },
+    "k167": {
+      "label": "g07",
+      "reasons": [
+        "The teenager is depicted as a child, approximately 8-10 years old, not 18.",
+        "The teenager is holding what appears to be a kite, not filament. Filament is a material used in 3D printing, and is not visually represented.",
+        "The scene is lively, but doesn't clearly show the teenager *using* the filament."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 226,
+      "verdict": "RETRY"
+    },
+    "k168": {
+      "label": "g07",
+      "reasons": [
+        "The child appears to be much younger than 12 years old. They look closer to 5-7.",
+        "The prompt specifically requests a *princess dress*, but the child is wearing a simple orange dress and a crown. While a crown is princess-adjacent, it doesn't fulfill the 'dress' requirement."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 176,
+      "verdict": "RETRY"
+    },
+    "k169": {
+      "label": "g07",
+      "reasons": [
+        "The age of the child appears to be around 8-10 years old, not 14.",
+        "The child is *driving* the car, not using a remote control. The prompt specifically asks for a remote control car."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 172,
+      "verdict": "RETRY"
+    },
+    "k17": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k170": {
+      "label": "g07",
+      "reasons": [
+        "The child is wearing sneakers, not dance shoes.",
+        "The prompt specifically requests 'dance shoes' and the image shows sneakers."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 154,
+      "verdict": "RETRY"
+    },
+    "k171": {
+      "label": "g07",
+      "reasons": [
+        "The age of the child appears to be around 10-12 years old, not 17.",
+        "The magic kit is present, but the child isn't actively *using* it in a way that demonstrates magic. It looks like they are simply holding/near the items.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 161,
+      "verdict": "RETRY"
+    },
+    "k172": {
+      "label": "g07",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The child is using art supplies, but it's not immediately clear *what* they are using. The focus is on the child's joy, not the act of creating with the supplies."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 197,
+      "verdict": "RETRY"
+    },
+    "k173": {
+      "label": "g07",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k174": {
+      "label": "g07",
+      "reasons": [
+        "The 'coding kit' is not clearly defined. While there's a laptop and some colorful boxes, it's not obvious they *are* a coding kit. It could be anything.",
+        "The age of the teenager is ambiguous. They appear younger than 15."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 158,
+      "verdict": "RETRY"
+    },
+    "k175": {
+      "label": "g07",
+      "reasons": [
+        "The prompt specifically requests a 'star chart' being *used* by the child. The image shows stars as decoration, but not a chart being actively used for navigation or learning. The child is pointing at a star, not interacting with a chart.",
+        "The child is younger than the requested age of 'about 10 years old' - appears to be around 6-7."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 187,
+      "verdict": "RETRY"
+    },
+    "k176": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k177": {
+      "label": "g08",
+      "reasons": [
+        "The subject is a child, not a teenager (about 16 years old as specified in the brief).",
+        "The subject is not *using* fabric, they are *with* fabric (a scarf blowing in the wind). The brief specifically asks for the subject to be *using* fabric.",
+        "The fabric is a scarf, not general fabric as implied by the brief."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 260,
+      "verdict": "RETRY"
+    },
+    "k178": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k179": {
+      "label": "g08",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 67,
+      "verdict": "RETRY"
+    },
+    "k18": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 29,
+      "verdict": "PASS"
+    },
+    "k180": {
+      "label": "g08",
+      "reasons": [
+        "The child is *near* a scrapbook, but is not actively *using* it. The prompt specifically asks for a child joyfully *using* a scrapbook.",
+        "There is some illegible text in the bottom right corner of the image."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 163,
+      "verdict": "RETRY"
+    },
+    "k181": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 76,
+      "verdict": "PASS"
+    },
+    "k182": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k183": {
+      "label": "g08",
+      "reasons": [
+        "The age of the child appears to be around 8-10 years old, not 13.",
+        "The child is holding a phone, not using design software on a computer or tablet."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 175,
+      "verdict": "RETRY"
+    },
+    "k184": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k185": {
+      "label": "g08",
+      "reasons": [
+        "The child appears to be much younger than 4 years old \u2013 more like a baby. The brief specifically requests a 'toddler, about 4 years old'.",
+        "There is a small logo/signature in the bottom right corner of the image. The brief states 'no logos'."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 199,
+      "verdict": "RETRY"
+    },
+    "k186": {
+      "label": "g08",
+      "reasons": [
+        "The age of the child appears to be around 10-12 years old, not 16. The brief specifically requests a teenager, about 16 years old.",
+        "The style is not soft and painterly. It's more illustrative and digital-looking."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 192,
+      "verdict": "RETRY"
+    },
+    "k187": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 404,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k188": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 405,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k189": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k19": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a signature visible in the bottom right corner of the image. This is a logo and violates the 'Must not show' requirement."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 149,
+      "verdict": "RETRY"
+    },
+    "k190": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k191": {
+      "label": "g08",
+      "reasons": [
+        "The 'planetarium' is depicted as a planet with rings, not the device. The brief asks for a *planetarium* to be used, implying the projector/device, not a celestial body.",
+        "The age of the child is off. The brief asks for a teenager (about 15 years old), but the child in the image appears to be around 8-10 years old."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 199,
+      "verdict": "RETRY"
+    },
+    "k192": {
+      "label": "g08",
+      "reasons": [
+        "The child is driving a ride-on car, not using a remote control car as specified in the brief.",
+        "The child appears much younger than 8 years old."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 172,
+      "verdict": "RETRY"
+    },
+    "k193": {
+      "label": "g08",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (about 17 years old) as specified in the brief.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 117,
+      "verdict": "RETRY"
+    },
+    "k194": {
+      "label": "g08",
+      "reasons": [
+        "The brief specifies a *toddler* (around 2 years old) but the illustration shows two young children who appear older than 2. They look more like 5-6 year olds.",
+        "The brief asks for *one* child, the illustration shows two.",
+        "While science experiments *are* shown, the focus is on the children and the setting. The experiments are somewhat secondary and don't feel like the primary activity.",
+        "There is a signature in the bottom right corner which could be considered a logo or lettering."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 215,
+      "verdict": "RETRY"
+    },
+    "k195": {
+      "label": "g08",
+      "reasons": [
+        "The teenager is present, but is not *using* the filament. The prompt specifically asks for the teenager to be joyfully using filament, implying an activity involving it (e.g., 3D printing, crafting, etc.). The image shows a teenager with a backpack and a string, but it's not clear what he's doing with it or that it's filament.",
+        "The prompt asks for an acacia tree, but it's not clear if the tree in the image is an acacia tree."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 236,
+      "verdict": "RETRY"
+    },
+    "k196": {
+      "label": "g08",
+      "reasons": [
+        "The age of the person in the illustration is significantly off. The brief requests a 17-year-old teenager, but the illustration depicts a child, likely around 8-10 years old.",
+        "The 'tracks' are not clearly defined or recognizable as a gift or toy. They appear to be a strange mechanical device, not something a teenager would joyfully use."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 212,
+      "verdict": "RETRY"
+    },
+    "k197": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k198": {
+      "label": "g08",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k199": {
+      "label": "g08",
+      "reasons": [
+        "The teenager is a LEGO minifigure, not a traditionally illustrated teenager. The brief asks for a 'storybook illustration' implying a painted or drawn style, not a rendering of a LEGO figure.",
+        "The 'using' aspect is weak. The minifigure is *made* of LEGO, not *using* a LEGO set to build something. It needs to be actively building or playing with a set.",
+        "The style is not 'soft painterly'. It's a very crisp, digital render."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 219,
+      "verdict": "RETRY"
+    },
+    "k20": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 406,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k200": {
+      "label": "g08",
+      "reasons": [
+        "The prompt specifically requests the teenager to be *using* superhero action figures, but the image only shows the teenager *wearing* a Superman shirt and holding balloons. The action figures are missing.",
+        "The age of the teenager appears to be much younger than 18. They look closer to 8-10 years old."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 175,
+      "verdict": "RETRY"
+    },
+    "k21": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a signature visible in the bottom right corner of the image. This is a logo and violates the 'Must not show' rule."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 96,
+      "verdict": "RETRY"
+    },
+    "k22": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k23": {
+      "label": "g01-resume",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The prompt specified a child about 8 years old, but the child in the image appears younger, perhaps 5-6 years old."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 115,
+      "verdict": "RETRY"
+    },
+    "k24": {
+      "label": "g01-resume",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k25": {
+      "label": "g01-resume",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (about 17 years old) as specified in the brief.",
+        "The subject is using *a* book, but the prompt asks for books (plural)."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 153,
+      "verdict": "RETRY"
+    },
+    "k26": {
+      "label": "g02",
+      "reasons": [
+        "The 'horse toys' are not clearly visible. The horse appears to be a full-sized horse, not a toy.",
+        "The age of the person is not clearly 18. They appear much younger, closer to 10-12 years old."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 191,
+      "verdict": "RETRY"
+    },
+    "k27": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k28": {
+      "label": "g02",
+      "reasons": [
+        "The child appears to be much younger than 11 years old. They look closer to 5-6.",
+        "The child is wearing a crown, not a tiara."
+      ],
+      "tokens_in": 405,
+      "tokens_out": 164,
+      "verdict": "RETRY"
+    },
+    "k29": {
+      "label": "g02",
+      "reasons": [
+        "The child is present, but is not *using* the beads. They are simply standing near them.",
+        "The child appears to be around 8-10 years old, not 12."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 129,
+      "verdict": "RETRY"
+    },
+    "k30": {
+      "label": "g02",
+      "reasons": [
+        "The age of the person is not 18 years old. The person appears to be a child, around 10-12 years old.",
+        "The person is using a book, but it is not clearly a recipe book. It could be any book."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 170,
+      "verdict": "RETRY"
+    },
+    "k31": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k32": {
+      "label": "g02",
+      "reasons": [
+        "The prompt specifically requests the teenager to be *using* a magic kit, but the illustration shows a teenager with no magic kit visible. He is simply waving near balloons.",
+        "While the scene is generally warm and sunny, the 'soft painterly style' is not strongly evident. It's more illustrative and polished than painterly."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 196,
+      "verdict": "RETRY"
+    },
+    "k33": {
+      "label": "g02",
+      "reasons": [
+        "The child is driving a ride-on toy car, not using a remote control car. This is a significant deviation from the prompt.",
+        "The age of the child appears to be closer to 8-10 years old, not 13."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 191,
+      "verdict": "RETRY"
+    },
+    "k34": {
+      "label": "g02",
+      "reasons": [
+        "The age of the person is off. The brief asks for a 17-year-old, but the person in the image appears much younger, closer to 10-12 years old.",
+        "The signature in the bottom right corner could be interpreted as a logo."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 126,
+      "verdict": "RETRY"
+    },
+    "k35": {
+      "label": "g02",
+      "reasons": [
+        "The prompt specifically asks for the child to be *using patterns*, but the image shows the child looking up at a flying object. There's no indication of pattern usage.",
+        "The child is looking at a flying object, which wasn't mentioned in the brief."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 188,
+      "verdict": "RETRY"
+    },
+    "k36": {
+      "label": "g02",
+      "reasons": [
+        "There is lettering and a logo in the bottom corners of the image.",
+        "The filament is not being *used* - it's just lying on the floor and being held. The prompt asks for the child to be *joyfully using* it."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 122,
+      "verdict": "RETRY"
+    },
+    "k37": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k38": {
+      "label": "g02",
+      "reasons": [
+        "There is lettering visible on the computer screen."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 71,
+      "verdict": "RETRY"
+    },
+    "k39": {
+      "label": "g02",
+      "reasons": [
+        "The prompt specifically requests the child to be *using crafts*, but the image shows a child walking through a market. There are items *for* crafts (like flowers), but the child isn't actively engaged in crafting.",
+        "While there's no obvious lettering or logos, there are small details on the buildings that *could* be interpreted as signage, though it's unclear. It's better to be safe."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 214,
+      "verdict": "RETRY"
+    },
+    "k40": {
+      "label": "g02",
+      "reasons": [
+        "The age of the child is incorrect. The brief specifies a 17-year-old teenager, but the child in the image appears to be around 7-8 years old.",
+        "There is a signature in the bottom right corner which could be considered a logo or branding."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 173,
+      "verdict": "RETRY"
+    },
+    "k41": {
+      "label": "g02",
+      "reasons": [
+        "The character appears to be a young child (around 7-8 years old), not a teenager (around 15 years old) as specified in the brief.",
+        "The magic kit is not clearly visible or being *used*. It's held up, but it's unclear if magic is happening or if it's just being shown off.",
+        "The composition isn't centered. The character is slightly off-center."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 228,
+      "verdict": "RETRY"
+    },
+    "k42": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 404,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k43": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k44": {
+      "label": "g02",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (around 16 years old) as specified in the brief.",
+        "The dollhouse is present, but it's very small and almost hidden. It doesn't feel like the teenager is *using* it, more like it's just *there*."
+      ],
+      "tokens_in": 405,
+      "tokens_out": 196,
+      "verdict": "RETRY"
+    },
+    "k45": {
+      "label": "g02",
+      "reasons": [
+        "The brief asks for a tiara, but the image shows a crown.",
+        "The brief asks for a teenager (about 15 years old), but the image shows a child."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 131,
+      "verdict": "RETRY"
+    },
+    "k46": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 29,
+      "verdict": "PASS"
+    },
+    "k47": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k48": {
+      "label": "g02",
+      "reasons": [
+        "The subject appears to be a child, not a teenager (around 18 years old) as specified in the brief.",
+        "The subject is holding the hula hoop above their head, not *using* it as in spinning it around their waist."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 171,
+      "verdict": "RETRY"
+    },
+    "k49": {
+      "label": "g02",
+      "reasons": [
+        "There is a small logo/signature in the bottom right corner of the image. This violates the 'Must not show' requirement of 'no logos'."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 103,
+      "verdict": "RETRY"
+    },
+    "k50": {
+      "label": "g02",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k51": {
+      "label": "g03",
+      "reasons": [
+        "The age of the child appears to be much younger than 17. They look around 8-10 years old.",
+        "The tree does not appear to be an acacia tree. It lacks the characteristic flat-topped, spreading crown and feathery leaves.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 157,
+      "verdict": "RETRY"
+    },
+    "k52": {
+      "label": "g03",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The child is reading a comic book, but there are also other books visible that are not comic books. The prompt specifically asks for the child to be joyfully using *comic books*."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 178,
+      "verdict": "RETRY"
+    },
+    "k53": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k54": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 399,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k55": {
+      "label": "g03",
+      "reasons": [
+        "The prompt asked for *unicorns*, but the image shows horses. This is a significant deviation.",
+        "The child appears younger than 12 years old."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 129,
+      "verdict": "RETRY"
+    },
+    "k56": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k57": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k58": {
+      "label": "g03",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The age of the character appears to be closer to 10-12 years old, not 17."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 100,
+      "verdict": "RETRY"
+    },
+    "k59": {
+      "label": "g03",
+      "reasons": [
+        "The age of the character appears to be closer to 8-10 years old, not 15. The brief specifically requests a teenager.",
+        "The tree is not clearly an acacia tree. While it's a large tree, the distinctive features of an acacia (flat-topped, delicate leaves) are not prominent.",
+        "There is a signature/initials in the bottom right corner which could be considered a logo or branding."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 217,
+      "verdict": "RETRY"
+    },
+    "k60": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 403,
+      "tokens_out": 29,
+      "verdict": "PASS"
+    },
+    "k61": {
+      "label": "g03",
+      "reasons": [
+        "The teenager is using a book, not puzzles. While there are puzzle pieces scattered around, the teenager is not actively *using* them.",
+        "The prompt specifically asks for the teenager to be 'joyfully using puzzles', which isn't happening in the image."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 172,
+      "verdict": "RETRY"
+    },
+    "k62": {
+      "label": "g03",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which constitutes lettering/a logo.",
+        "The age of the character is ambiguous. While appearing young, they don't clearly read as 16 years old."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 158,
+      "verdict": "RETRY"
+    },
+    "k63": {
+      "label": "g03",
+      "reasons": [
+        "There appears to be lettering in the bottom right corner of the image."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 91,
+      "verdict": "RETRY"
+    },
+    "k64": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 29,
+      "verdict": "PASS"
+    },
+    "k65": {
+      "label": "g03",
+      "reasons": [
+        "The image shows sneakers, not dance shoes. This is a critical failure as the prompt specifically requests 'dance shoes'.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 178,
+      "verdict": "RETRY"
+    },
+    "k66": {
+      "label": "g03",
+      "reasons": [
+        "The subject is a child, not a teenager (around 15 years old) as specified in the brief.",
+        "The child is *near* a dollhouse, but not actively *using* it. It's partially visible in the background, but the focus isn't on the interaction with the dollhouse.",
+        "The prompt asked for a 'wide veranda' but the veranda appears quite small."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 208,
+      "verdict": "RETRY"
+    },
+    "k67": {
+      "label": "g03",
+      "reasons": [
+        "The age of the child is off. The brief specifies a teenager (about 17 years old), but the child in the illustration appears to be around 8-10 years old.",
+        "The tree is not an acacia tree. While it's a large tree, it doesn't have the distinctive flat-topped, spreading crown of an acacia.",
+        "The child doesn't appear 'joyfully' using the chess set. Their expression is more focused/thoughtful than joyful."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 241,
+      "verdict": "RETRY"
+    },
+    "k68": {
+      "label": "g03",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image.",
+        "The age of the child appears younger than 7 years old."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 82,
+      "verdict": "RETRY"
+    },
+    "k69": {
+      "label": "g03",
+      "reasons": [
+        "The child is a LEGO minifigure, not a human child or teenager as requested. The prompt specifically asks for a 'happy child, about 11 years old'.",
+        "The style is not soft and painterly, it's very digital and sharp."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 174,
+      "verdict": "RETRY"
+    },
+    "k70": {
+      "label": "g03",
+      "reasons": [
+        "The child is present, but is not using a star chart. The prompt specifically states the child should be *using* a star chart.",
+        "While the scene is beautiful and matches the style request, it fails to meet the core requirement of showing the child interacting with the star chart."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 172,
+      "verdict": "RETRY"
+    },
+    "k71": {
+      "label": "g03",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k72": {
+      "label": "g03",
+      "reasons": [
+        "The child is *with* a sewing kit, but not actively *using* it. They are smiling at something off-camera, and the sewing kit is just open in front of them. The prompt specifically asks for the child to be 'joyfully using' the kit.",
+        "The child appears younger than 9 years old."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 185,
+      "verdict": "RETRY"
+    },
+    "k73": {
+      "label": "g03",
+      "reasons": [
+        "The subject appears to be a child, approximately 8-10 years old, not a teenager (around 14 years old) as specified in the brief.",
+        "There is a logo/signature in the bottom right corner of the image."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 130,
+      "verdict": "RETRY"
+    },
+    "k74": {
+      "label": "g03",
+      "reasons": [
+        "The child appears much younger than 12 years old. They look closer to 6-8.",
+        "The composition isn't perfectly centered. The child is slightly to the left."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 168,
+      "verdict": "RETRY"
+    },
+    "k75": {
+      "label": "g03",
+      "reasons": [
+        "The age of the child is incorrect. The prompt specifies a 17-year-old teenager, but the illustration depicts a young child (around 8-10 years old).",
+        "The fishing guide is not clearly visible. While a fishing rod is present, it's not clear if it's being *used as a guide* (e.g., with a map or instructions).",
+        "The acacia tree is present, but it doesn't dominate the scene as 'big' would suggest."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 241,
+      "verdict": "RETRY"
+    },
+    "k76": {
+      "label": "g04",
+      "reasons": [
+        "The child appears much younger than 11 years old. They look closer to 5-7.",
+        "While there are paint pots and splashes, the 'paint set' isn't clearly defined as a cohesive set. It's more just scattered paint supplies.",
+        "There is a signature in the bottom right corner which could be considered a logo."
+      ],
+      "tokens_in": 405,
+      "tokens_out": 135,
+      "verdict": "RETRY"
+    },
+    "k77": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 402,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k78": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k79": {
+      "label": "g04",
+      "reasons": [
+        "There is a signature visible in the bottom right corner of the image. This is considered lettering and violates the 'Must not show' rule."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 87,
+      "verdict": "RETRY"
+    },
+    "k80": {
+      "label": "g04",
+      "reasons": [
+        "The child appears to be around 8-10 years old, not a teenager (about 13 years old) as specified in the brief.",
+        "There is a signature in the bottom right corner which could be considered a logo."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 169,
+      "verdict": "RETRY"
+    },
+    "k81": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k82": {
+      "label": "g04",
+      "reasons": [
+        "There is a logo visible on the RC helicopter.",
+        "The style is not soft and painterly, it's more digital and sharp."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 166,
+      "verdict": "RETRY"
+    },
+    "k83": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 404,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k84": {
+      "label": "g04",
+      "reasons": [
+        "The child appears to be much younger than 10 years old. They look more like a toddler or very young child (around 3-5 years old).",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 199,
+      "verdict": "RETRY"
+    },
+    "k85": {
+      "label": "g04",
+      "reasons": [
+        "The age of the child is off. The brief specifies an 11-year-old, but the children in the image appear much younger, perhaps 6-8 years old.",
+        "There is a signature in the bottom right corner, which could be considered a logo or branding."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 175,
+      "verdict": "RETRY"
+    },
+    "k86": {
+      "label": "g04",
+      "reasons": [
+        "The child is holding a star-shaped object, but it is not clearly a *star chart*. It's ambiguous and could be a toy or just a decorative star. The prompt specifically asks for a star chart to be *used*.",
+        "The age of the child is difficult to determine, but appears younger than 7."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 204,
+      "verdict": "RETRY"
+    },
+    "k87": {
+      "label": "g04",
+      "reasons": [
+        "The car appears to be a ride-on car, not a remote control car. The prompt specifically requests a *remote control* car.",
+        "The car has a logo on the front."
+      ],
+      "tokens_in": 403,
+      "tokens_out": 195,
+      "verdict": "RETRY"
+    },
+    "k88": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k89": {
+      "label": "g04",
+      "reasons": [
+        "There are logos/signatures in the bottom right corner of the image.",
+        "The prompt asked for speakers, but the child is wearing headphones instead."
+      ],
+      "tokens_in": 399,
+      "tokens_out": 133,
+      "verdict": "RETRY"
+    },
+    "k90": {
+      "label": "g04",
+      "reasons": [
+        "The brief asks for *a* happy teenager (singular), but the illustration shows two children.",
+        "The age is specified as about 13 years old, but the children appear younger than that.",
+        "The composition is not centered. The subjects are slightly to the left."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 155,
+      "verdict": "RETRY"
+    },
+    "k91": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 401,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k92": {
+      "label": "g04",
+      "reasons": [
+        "The child appears much younger than 9 years old \u2013 looks closer to 5-6.",
+        "The star chart is present, but it's not being *used* in a way that's clear. The child is holding it up, but not actively reading or interacting with it as one would when using a star chart.",
+        "There is a signature in the bottom right corner which could be considered a logo."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 177,
+      "verdict": "RETRY"
+    },
+    "k93": {
+      "label": "g04",
+      "reasons": [
+        "The child is present, but is *looking* at the playset, not *using* it. The prompt specifically asks for the child to be joyfully *using* the stable playset.",
+        "The playset is very small and not the focus of the image. It needs to be more prominent and the child actively engaged with it."
+      ],
+      "tokens_in": 404,
+      "tokens_out": 210,
+      "verdict": "RETRY"
+    },
+    "k94": {
+      "label": "g04",
+      "reasons": [],
+      "tokens_in": 400,
+      "tokens_out": 22,
+      "verdict": "PASS"
+    },
+    "k95": {
+      "label": "g04",
+      "reasons": [
+        "The camping gear is minimal. While a backpack is present, it doesn't feel like the child is *using* camping gear in a joyful way. More visible and actively used camping gear is needed (e.g., a tent partially set up, a lantern, a cooking pot, a map, etc.).",
+        "The prompt asks for a lively market square with striped awnings. While there are awnings, they are not prominently striped."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 221,
+      "verdict": "RETRY"
+    },
+    "k96": {
+      "label": "g04",
+      "reasons": [
+        "The 'tackle box' is more of a generic box with a latch. It doesn't resemble a tackle box with compartments and fishing gear.",
+        "The child is *using* the box by sitting *in* it, not *with* it as a tackle box would be used. The prompt asks for the child to be joyfully *using* the tackle box."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 202,
+      "verdict": "RETRY"
+    },
+    "k97": {
+      "label": "g04",
+      "reasons": [
+        "The subject is a child, not a teenager (about 17 years old) as specified in the brief.",
+        "The child appears to be around 8-10 years old, significantly younger than the requested 17-year-old teenager."
+      ],
+      "tokens_in": 400,
+      "tokens_out": 180,
+      "verdict": "RETRY"
+    },
+    "k98": {
+      "label": "g04",
+      "reasons": [
+        "The child is not *using* crafts, they are simply happy and running with arms outstretched. The brief specifically asks for a child *using* crafts.",
+        "While the scene is lovely, there's no visible evidence of crafts being used or even present (other than the implied making of the lanterns, which isn't the child's activity)."
+      ],
+      "tokens_in": 401,
+      "tokens_out": 236,
+      "verdict": "RETRY"
+    },
+    "k99": {
+      "label": "g04",
+      "reasons": [
+        "The age of the child appears to be around 8-10 years old, not 15.",
+        "The tree is large, but doesn't appear to be an acacia tree.",
+        "There is a signature in the bottom right corner, which could be considered a logo."
+      ],
+      "tokens_in": 402,
+      "tokens_out": 121,
+      "verdict": "RETRY"
+    }
+  },
+  "states": {
+    "g01-first": "CANCELLED",
+    "g01-resume": "COMPLETED",
+    "g02": "COMPLETED",
+    "g03": "COMPLETED",
+    "g04": "COMPLETED",
+    "g05": "COMPLETED",
+    "g06": "COMPLETED",
+    "g07": "COMPLETED",
+    "g08": "COMPLETED"
+  }
+}
